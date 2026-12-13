@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-labelledby="t d">
   <title id="t">Nate Broughton</title>
-  <desc id="d">Computing and cybersecurity at the University of Guelph. Building tools for elections, finance and online communities.</desc>
+  <desc id="d">Operator, technologist, and occasional student.</desc>
   <style>
     .in { animation: in 0.9s cubic-bezier(.2,.7,.2,1) both; }
     .d1 { animation-delay: 0.9s; } .d2 { animation-delay: 1.05s; } .d3 { animation-delay: 1.3s; } .d4 { animation-delay: 1.45s; }
@@ -45,8 +45,7 @@
     <text class="in d1" x="68" y="204" font-size="108">Nate</text>
     <text class="in d2" x="68" y="306" font-size="108">Broughton<tspan fill="#568cff">.</tspan></text>
   </g>
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="23" fill="#a6adbc">
-    <text class="in d3" x="72" y="360">Computing &amp; cybersecurity · University of Guelph</text>
-    <text class="in d4" x="72" y="394">Building tools for elections, finance and online communities.</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="27" fill="#a6adbc">
+    <text class="in d3" x="72" y="372">Operator, technologist, and occasional student.</text>
   </g>
 </svg>

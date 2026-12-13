@@ -2,14 +2,16 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/header-light.svg" />
-    <img alt="Nate Broughton. Computing and cybersecurity at the University of Guelph. Building tools for elections, finance and online communities." src="./profile/header-dark.svg" width="100%" />
+    <img alt="Nate Broughton. Operator, technologist, and occasional student." src="./profile/header-dark.svg" width="100%" />
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://broughton.sh"><img alt="broughton.sh" src="https://img.shields.io/badge/broughton.sh-568cff?style=for-the-badge&logo=astro&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/nathaniel-broughton/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-090b10?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:nate@broughton.sh"><img alt="nate@broughton.sh" src="https://img.shields.io/badge/nate@broughton.sh-090b10?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
+  <a href="https://broughton.sh"><b>broughton.sh</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nathaniel-broughton/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:nate@broughton.sh"><b>nate@broughton.sh</b></a>
 </p>
 
 I'm a computing student at the **University of Guelph**, focusing on **cybersecurity**. I like building software and figuring out how systems work under the hood.
@@ -27,35 +29,68 @@ const nate = {
 
 ## Selected work
 
-<a href="https://broughton.sh/csa-voting/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/card-voting-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./profile/card-voting-light.svg" /><img alt="CSA Voting: the student union's election platform, down to verifiable voting receipts." src="./profile/card-voting-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://broughton.sh/ledger/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/card-ledger-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./profile/card-ledger-light.svg" /><img alt="Ledger: self-hosted accounting for Canadian businesses and nonprofits." src="./profile/card-ledger-dark.svg" width="49%" /></picture></a>
-<a href="https://broughton.sh/alveus/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/card-alveus-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./profile/card-alveus-light.svg" /><img alt="Alveus Sanctuary: merged work across the sanctuary's website and Twitch extension." src="./profile/card-alveus-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://broughton.sh/csa/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/card-csa-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./profile/card-csa-light.svg" /><img alt="CSA Guelph: ClubMail, CSA Jobs and csaonline.ca, built from the ground up." src="./profile/card-csa-dark.svg" width="49%" /></picture></a>
-
 <table>
   <tr>
-    <td><a href="https://nate.bot"><b>NateBot</b></a></td>
-    <td>My dream all-in-one Discord bot.</td>
+    <th align="left">Project</th>
+    <th align="left">What it is</th>
+    <th align="left">Built with</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/CtrlNate/twitch-chat-widget-v2"><b>Twitch chat widget</b></a></td>
-    <td>My stream's chat overlay, written with Web Components.</td>
+    <td><a href="https://broughton.sh/csa-voting/"><b>CSA Voting</b></a><br /><sub><a href="https://vote.csaonline.ca">live</a> · <a href="https://github.com/csaguelph/voting">source</a></sub></td>
+    <td>The University of Guelph student union's election platform, from ballot design to verifiable voting receipts.</td>
+    <td><sub>TypeScript · Next.js · Merkle proofs</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://broughton.sh/ledger/"><b>Ledger</b></a></td>
+    <td>Self-hosted accounting for Canadian businesses and nonprofits: bookkeeping, cash forecasting, payroll and fund tracking.</td>
+    <td><sub>TypeScript · Next.js · PostgreSQL</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://broughton.sh/csa/"><b>CSA Guelph</b></a><br /><sub><a href="https://github.com/csaguelph">open source</a></sub></td>
+    <td>ClubMail, CSA Jobs and csaonline.ca, built from the ground up for the student union. Parts are open source, including <a href="https://github.com/csaguelph/clubmail">ClubMail</a> and a <a href="https://github.com/csaguelph/wp-gf-oauth">Microsoft 365 sign-in plugin for Gravity Forms</a>.</td>
+    <td><sub>WordPress · PHP · TypeScript</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://nate.bot"><b>NateBot</b></a></td>
+    <td>My dream all-in-one Discord bot, with a web dashboard.</td>
+    <td><sub>TypeScript · discord.js · PostgreSQL · Redis</sub></td>
   </tr>
   <tr>
     <td><a href="https://atriarchy.studio"><b>Atriarchy Studios</b></a></td>
     <td>The studio's public website.</td>
+    <td><sub>Astro · TypeScript</sub></td>
   </tr>
   <tr>
     <td><a href="https://ndbinnovations.ca"><b>NDB Innovations</b></a></td>
     <td>My company: IT consulting, managed services and infrastructure support.</td>
+    <td><sub>IT infrastructure</sub></td>
   </tr>
 </table>
 
 ## Toolbox
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,astro,nodejs,postgres,tailwind,php,wordpress,swift,go,docker,linux,cloudflare,vercel&perline=15&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,astro,nodejs,postgres,tailwind,php,wordpress,swift,go,docker,linux,cloudflare,vercel&perline=15&theme=light" />
-  <img alt="TypeScript, React, Next.js, Astro, Node.js, PostgreSQL, Tailwind CSS, PHP, WordPress, Swift, Go, Docker, Linux, Cloudflare, Vercel" src="https://skillicons.dev/icons?i=ts,react,nextjs,astro,nodejs,postgres,tailwind,php,wordpress,swift,go,docker,linux,cloudflare,vercel&perline=15&theme=dark" />
-</picture>
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img alt="TypeScript, JavaScript, Python, PHP, Java, Kotlin, Swift, Go, C, Solidity, Bash, PowerShell" src="https://skillicons.dev/icons?i=ts,js,python,php,java,kotlin,swift,go,c,solidity,bash,powershell" /></td>
+  </tr>
+  <tr>
+    <td><b>Web</b></td>
+    <td><img alt="React, Next.js, Tailwind CSS, Astro, HTML, CSS, Sass, WordPress" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,astro,html,css,sass,wordpress" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend&nbsp;&amp;&nbsp;data</b></td>
+    <td><img alt="Node.js, Prisma, PostgreSQL, Redis, discord.js, Vitest" src="https://skillicons.dev/icons?i=nodejs,prisma,postgres,redis,discordjs,vitest" /></td>
+  </tr>
+  <tr>
+    <td><b>Infra&nbsp;&amp;&nbsp;ops</b></td>
+    <td><img alt="Docker, Linux, Windows, Cloudflare, Vercel, AWS, GitHub Actions, Nix, Raspberry Pi" src="https://skillicons.dev/icons?i=docker,linux,windows,cloudflare,vercel,aws,githubactions,nix,raspberrypi" /></td>
+  </tr>
+  <tr>
+    <td><b>Also</b></td>
+    <td>tRPC · Zod · TanStack Query · Better Auth · pnpm · n8n · Microsoft 365 &amp; Entra ID</td>
+  </tr>
+</table>
 
 ## Activity
 
