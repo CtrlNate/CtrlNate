@@ -18,6 +18,8 @@ I'm a computing student at the **University of Guelph**, focusing on **cybersecu
 
 I also run [**NDB Innovations**](https://ndbinnovations.ca), helping businesses plan, build and manage their IT. Working with the people who rely on those systems shapes how I write software: when something breaks, how quickly can someone else figure out what happened?
 
+Outside of work, I self-host a lot. My homelab runs on Proxmox, with a NAS, monitoring, Home Assistant, n8n automations and game servers behind a reverse proxy, all reachable over Tailscale and WireGuard.
+
 ```ts
 const nate = {
   studying: "Bachelor of Computing, cybersecurity @ Guelph",
@@ -69,38 +71,13 @@ const nate = {
 
 ## Toolbox
 
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td><img alt="TypeScript, JavaScript, Python, PHP, Java, Kotlin, Swift, Go, C, Solidity, Bash, PowerShell" src="https://skillicons.dev/icons?i=ts,js,python,php,java,kotlin,swift,go,c,solidity,bash,powershell" /></td>
-  </tr>
-  <tr>
-    <td><b>Web</b></td>
-    <td><img alt="React, Next.js, Tailwind CSS, Astro, HTML, CSS, Sass, WordPress" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,astro,html,css,sass,wordpress" /></td>
-  </tr>
-  <tr>
-    <td><b>Backend,&nbsp;data<br />&amp;&nbsp;testing</b></td>
-    <td><img alt="Node.js, Prisma, PostgreSQL, Redis, discord.js, Vitest" src="https://skillicons.dev/icons?i=nodejs,prisma,postgres,redis,discordjs,vitest" /></td>
-  </tr>
-  <tr>
-    <td><b>Infra&nbsp;&amp;&nbsp;ops</b></td>
-    <td><img alt="Docker, Linux, Windows, Cloudflare, Vercel, AWS, GitHub Actions, Nix, Raspberry Pi" src="https://skillicons.dev/icons?i=docker,linux,windows,cloudflare,vercel,aws,githubactions,nix,raspberrypi" /></td>
-  </tr>
-  <tr>
-    <td><b>Certified</b></td>
-    <td><a href="https://www.credly.com/badges/39334838-cd92-448c-995b-f6ffae4a1fa9">ISC2 Certified in Cybersecurity (CC)</a> · <a href="https://www.credly.com/badges/f2c6206f-1958-4b77-bf7f-1aa00bd20e43">IBM Cybersecurity Analyst</a></td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/toolbox-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/toolbox-light.svg" />
+  <img alt="Languages: TypeScript, JavaScript, Python, PHP, Java, Kotlin, Swift, Go, Bash, PowerShell. Web: React, Next.js, Tailwind, Astro, HTML, CSS, Sass, WordPress. Backend and data: Node.js, Prisma, PostgreSQL, Redis, discord.js. Testing and product: Playwright, Vitest, Stripe, PostHog. Infra and ops: Docker, Linux, Windows, Cloudflare, Vercel, AWS, GitHub Actions, Nix. Homelab: Proxmox, Tailscale, WireGuard, Home Assistant, n8n, Pterodactyl, Raspberry Pi." src="./profile/toolbox-dark.svg" width="100%" />
+</picture>
 
-## Recently shipped
-
-<!-- SHIPPED:START -->
-- [Soft-delete elections so their audit history is kept](https://github.com/csaguelph/voting/pull/194) in [csaguelph/voting](https://github.com/csaguelph/voting) · <sub>Dec 2026</sub>
-- [Stop voting while an election is inactive](https://github.com/csaguelph/voting/pull/193) in [csaguelph/voting](https://github.com/csaguelph/voting) · <sub>Dec 2026</sub>
-- [Add SEIF report functionality and related enhancements](https://github.com/csaguelph/seif/pull/8) in [csaguelph/seif](https://github.com/csaguelph/seif) · <sub>Mar 2026</sub>
-- [CSA-8: Format SEIF application phone numbers with country-aware parsing](https://github.com/csaguelph/seif/pull/9) in [csaguelph/seif](https://github.com/csaguelph/seif) · <sub>Mar 2026</sub>
-- [Calculate analytics based on delivered emails only"](https://github.com/csaguelph/clubmail/pull/83) in [csaguelph/clubmail](https://github.com/csaguelph/clubmail) · <sub>Nov 2025</sub>
-<!-- SHIPPED:END -->
+**Certified:** [ISC2 Certified in Cybersecurity (CC)](https://www.credly.com/badges/39334838-cd92-448c-995b-f6ffae4a1fa9) · [IBM Cybersecurity Analyst](https://www.credly.com/badges/f2c6206f-1958-4b77-bf7f-1aa00bd20e43)
 
 ## Activity
 
