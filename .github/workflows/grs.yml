@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/grs.yml]
+    paths: [.github/workflows/grs.yml, scripts/recently-shipped.mjs]
 
 concurrency:
   group: readme-cards
@@ -69,10 +69,19 @@ jobs:
             profile/snake-dark.svg?palette=github-dark&color_snake=#568cff&color_dots=#161b22,#0f2a5e,#1b48a8,#3a73ef,#91b2ff
             profile/snake-light.svg?color_snake=#2f6bf0&color_dots=#ebedf0,#cddcff,#93b3ff,#4f86f7,#285bba
 
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Recently shipped
+        run: node scripts/recently-shipped.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add profile/*.svg README.md
           git commit -m "Update README cards" || exit 0
           git push

@@ -38,7 +38,7 @@ const nate = {
   <tr>
     <td><a href="https://broughton.sh/csa-voting/"><b>CSA Voting</b></a><br /><sub><a href="https://vote.csaonline.ca">live</a> · <a href="https://github.com/csaguelph/voting">source</a></sub></td>
     <td>The University of Guelph student union's election platform, from ballot design to verifiable voting receipts.</td>
-    <td><sub>TypeScript · Next.js · Merkle proofs</sub></td>
+    <td><sub>TypeScript · Next.js · Merkle proofs · Playwright</sub></td>
   </tr>
   <tr>
     <td><a href="https://broughton.sh/ledger/"><b>Ledger</b></a></td>
@@ -79,7 +79,7 @@ const nate = {
     <td><img alt="React, Next.js, Tailwind CSS, Astro, HTML, CSS, Sass, WordPress" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,astro,html,css,sass,wordpress" /></td>
   </tr>
   <tr>
-    <td><b>Backend&nbsp;&amp;&nbsp;data</b></td>
+    <td><b>Backend,&nbsp;data<br />&amp;&nbsp;testing</b></td>
     <td><img alt="Node.js, Prisma, PostgreSQL, Redis, discord.js, Vitest" src="https://skillicons.dev/icons?i=nodejs,prisma,postgres,redis,discordjs,vitest" /></td>
   </tr>
   <tr>
@@ -87,10 +87,20 @@ const nate = {
     <td><img alt="Docker, Linux, Windows, Cloudflare, Vercel, AWS, GitHub Actions, Nix, Raspberry Pi" src="https://skillicons.dev/icons?i=docker,linux,windows,cloudflare,vercel,aws,githubactions,nix,raspberrypi" /></td>
   </tr>
   <tr>
-    <td><b>Also</b></td>
-    <td>tRPC · Zod · TanStack Query · Better Auth · pnpm · n8n · Microsoft 365 &amp; Entra ID</td>
+    <td><b>Certified</b></td>
+    <td><a href="https://www.credly.com/badges/39334838-cd92-448c-995b-f6ffae4a1fa9">ISC2 Certified in Cybersecurity (CC)</a> · <a href="https://www.credly.com/badges/f2c6206f-1958-4b77-bf7f-1aa00bd20e43">IBM Cybersecurity Analyst</a></td>
   </tr>
 </table>
+
+## Recently shipped
+
+<!-- SHIPPED:START -->
+- [Soft-delete elections so their audit history is kept](https://github.com/csaguelph/voting/pull/194) in [csaguelph/voting](https://github.com/csaguelph/voting) · <sub>Dec 2026</sub>
+- [Stop voting while an election is inactive](https://github.com/csaguelph/voting/pull/193) in [csaguelph/voting](https://github.com/csaguelph/voting) · <sub>Dec 2026</sub>
+- [Add SEIF report functionality and related enhancements](https://github.com/csaguelph/seif/pull/8) in [csaguelph/seif](https://github.com/csaguelph/seif) · <sub>Mar 2026</sub>
+- [CSA-8: Format SEIF application phone numbers with country-aware parsing](https://github.com/csaguelph/seif/pull/9) in [csaguelph/seif](https://github.com/csaguelph/seif) · <sub>Mar 2026</sub>
+- [Calculate analytics based on delivered emails only"](https://github.com/csaguelph/clubmail/pull/83) in [csaguelph/clubmail](https://github.com/csaguelph/clubmail) · <sub>Nov 2025</sub>
+<!-- SHIPPED:END -->
 
 ## Activity
 
@@ -112,3 +122,10 @@ const nate = {
 </picture>
 
 <sub>Most of my work lives in private and organization repos, so the graph says more than the pinned repos do. Cards refresh daily.</sub>
+
+---
+
+<p align="center"><sub>
+  Off the clock, I stream games as <a href="https://ctrlnate.com"><b>Ctrl Nate</b></a>.
+  For the operations and governance side of what I do, see <a href="https://nateb.ca"><b>nateb.ca</b></a>.
+</sub></p>
