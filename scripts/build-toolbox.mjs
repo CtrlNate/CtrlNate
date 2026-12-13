@@ -86,7 +86,6 @@ const groups = [
       ['Tailscale', { si: 'tailscale', dark: '#ffffff', light: '#242424' }],
       ['WireGuard', { si: 'wireguard', dark: '#e8474f', light: '#88171a' }],
       ['Home Assistant', { si: 'homeassistant', dark: '#18bcf2', light: '#18bcf2' }],
-      ['n8n', { si: 'n8n', dark: '#ff6d8f', light: '#ea4b71' }],
       ['Pterodactyl', { si: 'pterodactyl', dark: '#5b9be6', light: '#10539f' }],
       ['Raspberry Pi', { skill: 'raspberrypi' }],
     ],
