@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="t">
+  <title id="t">CSA Guelph: ClubMail, CSA Jobs and csaonline.ca, built from the ground up.</title>
+  <defs><clipPath id="frame"><rect x="0.5" y="0.5" width="639" height="379" rx="16"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="380" fill="#090b10"/>
+    <rect width="640" height="176" fill="#0e121a"/>
+    <line x1="0" y1="176.5" x2="640" y2="176.5" stroke="#242932"/>
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14">
+      <text x="36" y="58" fill="#5b6475">University of</text>
+      <text x="36" y="84" fill="#5b6475">Guelph CSA</text>
+      <text x="36" y="122" fill="#91b2ff">3 platforms</text>
+      <text x="36" y="148" fill="#5b6475">built end to end</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <rect x="296" y="52" width="150" height="112" rx="9" fill="#090b10" stroke="#242932"/>
+      <line x1="296" y1="76.5" x2="446" y2="76.5" stroke="#242932"/>
+      <circle cx="309" cy="64" r="3.5" fill="#5b6475"/>
+      <circle cx="321" cy="64" r="3.5" fill="#5b6475"/>
+      <text x="334" y="69" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#a6adbc">clubmail</text>
+      <rect x="310" y="90" width="72" height="9" rx="4.5" fill="#568cff" fill-opacity="0.75"/>
+      <rect x="310" y="108" width="118" height="7" rx="3.5" fill="#5b6475" fill-opacity="0.45"/>
+      <rect x="310" y="122" width="96" height="7" rx="3.5" fill="#5b6475" fill-opacity="0.45"/>
+      <rect x="310" y="136" width="108" height="7" rx="3.5" fill="#5b6475" fill-opacity="0.45"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6s" begin="0.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <rect x="380" y="30" width="150" height="112" rx="9" fill="#090b10" stroke="#242932"/>
+      <line x1="380" y1="54.5" x2="530" y2="54.5" stroke="#242932"/>
+      <circle cx="393" cy="42" r="3.5" fill="#5b6475"/>
+      <circle cx="405" cy="42" r="3.5" fill="#5b6475"/>
+      <text x="418" y="47" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#a6adbc">jobs</text>
+      <rect x="394" y="68" width="72" height="9" rx="4.5" fill="#568cff" fill-opacity="0.75"/>
+      <rect x="394" y="86" width="118" height="7" rx="3.5" fill="#5b6475" fill-opacity="0.45"/>
+      <rect x="394" y="100" width="96" height="7" rx="3.5" fill="#5b6475" fill-opacity="0.45"/>
+      <rect x="394" y="114" width="108" height="7" rx="3.5" fill="#5b6475" fill-opacity="0.45"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6s" begin="1.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <rect x="464" y="46" width="150" height="112" rx="9" fill="#090b10" stroke="#242932"/>
+      <line x1="464" y1="70.5" x2="614" y2="70.5" stroke="#242932"/>
+      <circle cx="477" cy="58" r="3.5" fill="#5b6475"/>
+      <circle cx="489" cy="58" r="3.5" fill="#5b6475"/>
+      <text x="502" y="63" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#a6adbc">csaonline.ca</text>
+      <rect x="478" y="84" width="72" height="9" rx="4.5" fill="#568cff" fill-opacity="0.75"/>
+      <rect x="478" y="102" width="118" height="7" rx="3.5" fill="#5b6475" fill-opacity="0.45"/>
+      <rect x="478" y="116" width="96" height="7" rx="3.5" fill="#5b6475" fill-opacity="0.45"/>
+      <rect x="478" y="130" width="108" height="7" rx="3.5" fill="#5b6475" fill-opacity="0.45"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="639" height="379" rx="16" fill="none" stroke="#242932"/>
+  <text x="36" y="220" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="1.5" fill="#568cff">04 · STUDENT UNION</text>
+  <text x="36" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.8" fill="#f5f6f9">CSA Guelph <tspan fill="#5b6475" font-weight="400">↗</tspan></text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" fill="#a6adbc">
+    <text x="36" y="298">ClubMail, CSA Jobs and csaonline.ca,</text>
+    <text x="36" y="326">built from the ground up.</text>
+  </g>
+  <text x="36" y="358" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#5b6475">WordPress  /  PHP  /  TypeScript</text>
+</svg>

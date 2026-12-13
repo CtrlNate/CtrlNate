@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="t">
+  <title id="t">Alveus Sanctuary: merged work across the sanctuary’s website and Twitch extension.</title>
+  <defs><clipPath id="frame"><rect x="0.5" y="0.5" width="639" height="379" rx="16"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="380" fill="#ffffff"/>
+    <rect width="640" height="176" fill="#f6f8fb"/>
+    <line x1="0" y1="176.5" x2="640" y2="176.5" stroke="#e1e5ec"/>
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14">
+      <text x="36" y="58" fill="#9aa3b2">alveusgg/alveusgg</text>
+      <text x="36" y="84" fill="#9aa3b2">alveusgg/extension</text>
+      <text x="36" y="122" fill="#285bba">12 merged PRs</text>
+      <text x="36" y="148" fill="#9aa3b2">open source</text>
+    </g>
+    <line x1="290" y1="112" x2="620" y2="112" stroke="#9aa3b2" stroke-width="2"/><path d="M300 112 C318 112 308 62 330 62 L330 62 C352 62 342 112 360 112" fill="none" stroke="#2f6bf0" stroke-width="2" stroke-opacity="0.55"/><circle cx="330" cy="62" r="5" fill="#f6f8fb" stroke="#2f6bf0" stroke-width="2"/><circle cx="360" cy="112" r="7" fill="#2f6bf0"/><path d="M380 112 C398 112 388 46 410 46 L420 46 C442 46 432 112 450 112" fill="none" stroke="#2f6bf0" stroke-width="2" stroke-opacity="0.67"/><circle cx="415" cy="46" r="5" fill="#f6f8fb" stroke="#2f6bf0" stroke-width="2"/><circle cx="450" cy="112" r="7" fill="#2f6bf0"/><path d="M430 112 C448 112 438 62 460 62 L490 62 C512 62 502 112 520 112" fill="none" stroke="#2f6bf0" stroke-width="2" stroke-opacity="0.79"/><circle cx="475" cy="62" r="5" fill="#f6f8fb" stroke="#2f6bf0" stroke-width="2"/><circle cx="520" cy="112" r="7" fill="#2f6bf0"/><path d="M530 112 C548 112 538 46 560 46 L570 46 C592 46 582 112 600 112" fill="none" stroke="#2f6bf0" stroke-width="2" stroke-opacity="0.91"/><circle cx="565" cy="46" r="5" fill="#f6f8fb" stroke="#2f6bf0" stroke-width="2"/><circle cx="600" cy="112" r="7" fill="#2f6bf0"/><circle cx="290" cy="112" r="4.5" fill="#f6f8fb" stroke="#9aa3b2" stroke-width="2"/><circle cx="330" cy="112" r="4.5" fill="#f6f8fb" stroke="#9aa3b2" stroke-width="2"/><circle cx="410" cy="112" r="4.5" fill="#f6f8fb" stroke="#9aa3b2" stroke-width="2"/><circle cx="480" cy="112" r="4.5" fill="#f6f8fb" stroke="#9aa3b2" stroke-width="2"/><circle cx="560" cy="112" r="4.5" fill="#f6f8fb" stroke="#9aa3b2" stroke-width="2"/><circle cx="620" cy="112" r="4.5" fill="#f6f8fb" stroke="#9aa3b2" stroke-width="2"/><circle r="4" fill="#285bba"><animate attributeName="cx" from="290" to="620" dur="5s" repeatCount="indefinite"/><animate attributeName="cy" values="112;112" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="5s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect x="0.5" y="0.5" width="639" height="379" rx="16" fill="none" stroke="#e1e5ec"/>
+  <text x="36" y="220" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="1.5" fill="#2f6bf0">03 · OPEN SOURCE</text>
+  <text x="36" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.8" fill="#0d1117">Alveus Sanctuary <tspan fill="#9aa3b2" font-weight="400">↗</tspan></text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" fill="#57606a">
+    <text x="36" y="298">Merged work across the sanctuary’s</text>
+    <text x="36" y="326">website and Twitch extension.</text>
+  </g>
+  <text x="36" y="358" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#9aa3b2">React  /  TypeScript  /  Open source</text>
+</svg>
