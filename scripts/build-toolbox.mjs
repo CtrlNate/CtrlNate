@@ -81,6 +81,8 @@ const groups = [
     title: 'Homelab',
     tools: [
       ['Proxmox', { si: 'proxmox', dark: '#e57000', light: '#e57000' }],
+      ['Unraid', { si: 'unraid', dark: '#f15a2c', light: '#f15a2c', scale: 8.5 }],
+      ['Nginx', { skill: 'nginx' }],
       ['Tailscale', { si: 'tailscale', dark: '#ffffff', light: '#242424' }],
       ['WireGuard', { si: 'wireguard', dark: '#e8474f', light: '#88171a' }],
       ['Home Assistant', { si: 'homeassistant', dark: '#18bcf2', light: '#18bcf2' }],
@@ -133,7 +135,10 @@ async function icon(spec, mode, c) {
   if (spec.si) {
     const svg = await get(`${SIMPLE_ICONS}/${spec.si}.svg`);
     const d = svg.match(/<path d="([^"]+)"/)[1];
-    return `${tile}<g transform="translate(56 56) scale(6)"><path fill="${spec[mode]}" d="${d}"/></g>`;
+    // Marks are drawn on a 24-unit grid; scale up wide, short ones.
+    const k = spec.scale ?? 6;
+    const o = 128 - 12 * k;
+    return `${tile}<g transform="translate(${o} ${o}) scale(${k})"><path fill="${spec[mode]}" d="${d}"/></g>`;
   }
   const svg = await get(`${DEVICON}/${spec.dev}`);
   const s = 184 / spec.box;

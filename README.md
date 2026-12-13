@@ -18,7 +18,7 @@ I'm a computing student at the **University of Guelph**, focusing on **cybersecu
 
 I also run [**NDB Innovations**](https://ndbinnovations.ca), helping businesses plan, build and manage their IT. Working with the people who rely on those systems shapes how I write software: when something breaks, how quickly can someone else figure out what happened?
 
-Outside of work, I self-host a lot. My homelab runs on Proxmox, with a NAS, monitoring, Home Assistant, n8n automations and game servers behind a reverse proxy, all reachable over Tailscale and WireGuard.
+Outside of work, I self-host a lot. My homelab runs on Proxmox and Unraid, with Home Assistant, n8n automations and game servers behind Nginx, all reachable over Tailscale and WireGuard.
 
 ```ts
 const nate = {
@@ -74,10 +74,10 @@ const nate = {
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/toolbox-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile/toolbox-light.svg" />
-  <img alt="Languages: TypeScript, JavaScript, Python, PHP, Java, Kotlin, Swift, Go, Bash, PowerShell. Web: React, Next.js, Tailwind, Astro, HTML, CSS, Sass, WordPress. Backend and data: Node.js, Prisma, PostgreSQL, Redis, discord.js. Testing and product: Playwright, Vitest, Stripe, PostHog. Infra and ops: Docker, Linux, Windows, Cloudflare, Vercel, AWS, GitHub Actions, Nix. Homelab: Proxmox, Tailscale, WireGuard, Home Assistant, n8n, Pterodactyl, Raspberry Pi." src="./profile/toolbox-dark.svg" width="100%" />
+  <img alt="Languages: TypeScript, JavaScript, Python, PHP, Java, Kotlin, Swift, Go, Bash, PowerShell. Web: React, Next.js, Tailwind, Astro, HTML, CSS, Sass, WordPress. Backend and data: Node.js, Prisma, PostgreSQL, Redis, discord.js. Testing and product: Playwright, Vitest, Stripe, PostHog. Infra and ops: Docker, Linux, Windows, Cloudflare, Vercel, AWS, GitHub Actions, Nix. Homelab: Proxmox, Unraid, Nginx, Tailscale, WireGuard, Home Assistant, n8n, Pterodactyl, Raspberry Pi." src="./profile/toolbox-dark.svg" width="100%" />
 </picture>
 
-**Certified:** [ISC2 Certified in Cybersecurity (CC)](https://www.credly.com/badges/39334838-cd92-448c-995b-f6ffae4a1fa9) · [IBM Cybersecurity Analyst](https://www.credly.com/badges/f2c6206f-1958-4b77-bf7f-1aa00bd20e43)
+**Certifications:** [ISC2 Certified in Cybersecurity (CC)](https://www.credly.com/badges/39334838-cd92-448c-995b-f6ffae4a1fa9) · [IBM Cybersecurity Analyst](https://www.credly.com/badges/f2c6206f-1958-4b77-bf7f-1aa00bd20e43)
 
 ## Activity
 
