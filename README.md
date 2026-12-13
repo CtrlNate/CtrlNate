@@ -18,7 +18,7 @@ I'm a computing student at the **University of Guelph**, focusing on **cybersecu
 
 I also run [**NDB Innovations**](https://ndbinnovations.ca), helping businesses plan, build and manage their IT. Working with the people who rely on those systems shapes how I write software: when something breaks, how quickly can someone else figure out what happened?
 
-Outside of work, I self-host a lot. My homelab runs on Proxmox and Unraid, with Home Assistant and game servers behind Nginx, all reachable over Tailscale and WireGuard.
+Outside of work, I self-host a lot.
 
 ```ts
 const nate = {
